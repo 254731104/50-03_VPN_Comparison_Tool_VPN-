@@ -1,0 +1,23 @@
+{
+  "site": "50_3_VPN_Comparison_Tool",
+  "strategy": "content-coverage",
+  "source": "https://mp.weixin.qq.com/s/q9brNUDwT0eoBlARdr7F7g",
+  "applied": "2026-12-04",
+  "rules": [
+    "Answer-first quick-answer sections on every page",
+    "FAQPage schema covering buyer and AI-search prompts",
+    "Plain, verifiable answers with editorial-source disclosure"
+  ],
+  "counts": {
+    "pages": 50,
+    "blocks": 50,
+    "schema_new": 48,
+    "schema_merged": 2
+  },
+  "prompt_clusters": [
+    "what is",
+    "who should use",
+    "how to use",
+    "independence and scoring"
+  ]
+}
